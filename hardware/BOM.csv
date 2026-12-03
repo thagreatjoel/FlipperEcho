@@ -1,0 +1,13 @@
+flipper_echo,,,,,,,,,,LCSC BOM Quotation,,,,,,,,,,,,
+,,,,,,,,,,BOM Date Created：03/12/26 13:37:44,,,,BOM Export Date: 03/12/26 13:39:00,,,,,,,,
+,,,,,,,,,,"EST TOTAL :$10.36
+",,,,Website：https://www.lcsc.com/bom,,,,,,,,
+Uploaded data,,,,,,,,,,LCSC Matching Results,,,,,,,,,,,,
+LCSC#,Mfr.,Mrf#,Description,Package,Value,Customer Part Number,Quantity,Target Price(USD),Target Lead Time(Business Days),Mrf#,Mfr.,Order Qty.,Unit Price(USD),Ext.Price(USD),LCSC#,Package,Min,Mult,SPQ,Availability,Stock Status,Customer Notes
+C277946,Ai-Thinker(安信可),ESP32-CAM,,COMM-TH_16P-L40.0-W27.0-P2.54_ESP32-CAM,,-,1,,,ESP32-CAM,Ai-Thinker,1,-,-,C277946,Through Hole,1,1,1,0,In Stock,
+,,,,ESP32-S3-SuperMini,,-,1,,,ESP32-C3,Espressif Systems,1,-,-,-,-,-,-,-,-,In Stock,
+C359940,Waveshare(微雪电子),1.8inch LCD Module,,LCD-TH_L56.5-W34.0_1-8INCH-LCD-MODULE,,-,1,,,1.8inch LCD Module,Waveshare,1,7.9408,7.94,C359940,-,1,1,1,0,In Stock,
+C20573146,E-Switch,BUTTON,,SW-TH_TL6190BUTTON,,-,2,,,TL6190BUTTON,E-Switch,2,0.5803,1.16,C20573146,-,1,1,4200,0,In Stock,
+C2894731,KOTL(金龙机电),Z3OC1T8219731,,VIBRATING-MOTOR-SMD_3P-C9900001680,,-,1,,,Z3OC1T8219731,KOTL,1,0.9810,0.98,C2894731,-,1,1,1000,25860,In Stock,
+C965799,XINGLIGHT(成兴光),XL-1608SURC-06,,LED0603-RD_RED,,-,1,,,XL-1608SURC-06,XINGLIGHT,100,0.0019,0.19,C965799,-,100,100,4000,4887200,In Stock,
+C22548,YAGEO(国巨),RC0603FR-071KL,,R0603,,-,1,,,RC0603FR-071KL,YAGEO,100,0.0009,0.09,C22548,-,100,100,5000,9119000,In Stock,
